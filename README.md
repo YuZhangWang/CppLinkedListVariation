@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/44LinkedListVariation` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppLinkedListVariation`](https://github.com/YuZhangWang/CppLinkedListVariation) |
-| 配套博客 | [Linked List Variation](https://yuzhang.wang/project-cpp-linked-list-variation/) |
+| 配套博客 | [Linked List Variation](https://yuzhang.wang/214-cpp-linked-list-variation/) |
 
 ## 目录结构
 
@@ -136,7 +136,7 @@ public:
 
 ## 相关文章
 
-- 博客文章：[Linked List Variation](https://yuzhang.wang/project-cpp-linked-list-variation/)
+- 博客文章：[Linked List Variation](https://yuzhang.wang/214-cpp-linked-list-variation/)
 - GitHub 仓库：[CppLinkedListVariation](https://github.com/YuZhangWang/CppLinkedListVariation)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
